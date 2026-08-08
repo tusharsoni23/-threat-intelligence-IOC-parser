@@ -1,0 +1,20 @@
+2026-08-08 ALERT Connection detected from 185.220.101.1
+2026-08-08 ALERT Malicious domain evil-example.com detected
+2026-08-08 ALERT Suspicious connection from 45.33.32.156
+2026-08-08 ALERT Malware communication with bad-domain.net
+2026-08-08 ALERT Connection detected from 103.21.244.10
+2026-08-08 ALERT C2 communication detected from 91.121.88.42
+2026-08-08 ALERT Phishing domain secure-login-example.com detected
+2026-08-08 ALERT Suspicious traffic from 172.67.145.22
+2026-08-08 ALERT Malware download from malicious-files.net
+2026-08-08 ALERT Connection detected from 194.26.135.119
+2026-08-08 ALERT Command and control domain c2-server-example.com detected
+2026-08-08 ALERT Suspicious connection from 89.248.165.16
+2026-08-08 ALERT Credential phishing domain account-verify-example.net detected
+2026-08-08 ALERT Connection detected from 156.146.56.136
+2026-08-08 ALERT Ransomware communication with ransomware-c2.net
+2026-08-08 ALERT Suspicious traffic from 185.234.72.18
+2026-08-08 ALERT Malicious domain update-check-example.com detected
+2026-08-08 ALERT Connection detected from 45.155.205.233
+2026-08-08 ALERT Data exfiltration domain transfer-data-example.net detected
+2026-08-08 ALERT Suspicious connection from 103.75.190.44

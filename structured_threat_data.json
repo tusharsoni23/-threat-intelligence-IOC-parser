@@ -1,0 +1,48 @@
+{
+    "ip_addresses": [
+        "185.234.72.18",
+        "91.121.88.42",
+        "156.146.56.136",
+        "45.33.32.156",
+        "194.26.135.119",
+        "185.220.101.1",
+        "103.21.244.10",
+        "103.75.190.44",
+        "45.155.205.233",
+        "172.67.145.22",
+        "89.248.165.16"
+    ],
+    "domains": [
+        "secure-login-example.com",
+        "ransomware-c2.net",
+        "malicious-files.net",
+        "account-verify-example.net",
+        "update-check-example.com",
+        "transfer-data-example.net",
+        "bad-domain.net",
+        "c2-server-example.com",
+        "evil-example.com"
+    ],
+    "iocs": [
+        "185.234.72.18",
+        "91.121.88.42",
+        "156.146.56.136",
+        "45.33.32.156",
+        "194.26.135.119",
+        "185.220.101.1",
+        "103.21.244.10",
+        "103.75.190.44",
+        "45.155.205.233",
+        "172.67.145.22",
+        "89.248.165.16",
+        "secure-login-example.com",
+        "ransomware-c2.net",
+        "malicious-files.net",
+        "account-verify-example.net",
+        "update-check-example.com",
+        "transfer-data-example.net",
+        "bad-domain.net",
+        "c2-server-example.com",
+        "evil-example.com"
+    ]
+}
